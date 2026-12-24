@@ -18,6 +18,8 @@ app.get('/firebase-applet-config.json', (_req, res) => {
 
 app.use('/src', express.static(path.join(__dirname, 'src')));
 app.use('/assets', express.static(path.join(__dirname, 'public', 'assets')));
+app.use('/node_modules', express.static(path.join(__dirname, 'node_modules')));
+app.use('/public', express.static(path.join(__dirname, 'public')));
 
 app.get(['/organizer', '/admin'], (_req, res) => {
   res.sendFile(path.join(__dirname, 'organizer.html'));
